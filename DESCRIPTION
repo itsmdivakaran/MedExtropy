@@ -1,6 +1,6 @@
 Package: MedExtropy
 Type: Package
-Title: Entropy and Extropy Measures for Probability Distributions
+Title: Entropy, Extropy, and Rényi Extropy for Health Data and Medical Imaging
 Version: 0.3.0
 Authors@R: c(
     person(given = "Divakaran", family = "Mahesh",
@@ -15,21 +15,20 @@ Authors@R: c(
            email = "jayalekshmi1408@gmail.com", 
            role = "aut",
            comment = c(ORCID = "0009-0000-7477-949X")))
-Description: Provides functions to compute Shannon entropy, Rényi entropy, Tsallis entropy, 
-    and related extropy measures for discrete probability distributions. Includes normalized 
-    versions and support for various q-orders. Useful for information theory, statistics, 
-    and machine learning applications.
+Description: Tools to compute entropy, extropy, and Rényi extropy for 
+    feature engineering in health data and medical imaging (e.g., MRI). 
+    Provides functions for tabular clinical datasets, signals, and 
+    medical image data (2D/3D). Integrates with oro.nifti, RNifti, and 
+    EBImage for image processing and radiomics feature extraction.
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 RoxygenNote: 7.3.2
-Suggests: 
-    knitr,
-    rmarkdown,
-    testthat (>= 3.0.0)
 Config/testthat/edition: 3
 Depends: 
-    R (>= 3.5)
+    R (>= 4.1)
+Imports: stats, utils, RNifti, oro.nifti, EBImage, entropy, infotheo
+Suggests: testthat, knitr, rmarkdown    
 LazyData: true
 VignetteBuilder: knitr
 URL: https://github.com/itsmdivakaran/MedExtropy
